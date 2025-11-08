@@ -1,0 +1,613 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #0f0f3a;
+}
+
+.navbar {
+    width: 100%;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #0f0f3a;
+    font-weight: 400;
+}
+
+.btn-nav {
+    background: #071a80;
+    padding: 10px 22px;
+    border: none;
+    color: #fff;
+    border-radius: 30px;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  .nav-links {
+    top: 70px;
+  }
+  .logo {
+    margin-bottom: 15px;
+  }
+}
+
+
+#menu-toggle{
+  display: none;
+}
+
+.menu-icon{
+  display: none;
+  font-size: 32px;
+  cursor: pointer;
+}
+@media (max-width: 900px){
+
+  .menu-icon{
+    display: block;
+  }
+
+  .btn-nav{
+    display: none;
+  }
+
+  .nav-links{
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+    background: white;
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    padding: 25px 0;
+    border-top: 1px solid #ddd;
+  }
+
+  .nav-links a{
+    padding: 12px 0;
+    display: block;
+  }
+  #menu-toggle:checked ~ .nav-links{
+    display: flex;
+    text-align: right;
+  }
+}
+
+.faq-hero {
+    position: relative;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.faq-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -150px;
+    width: 900px;
+    height: 90%;
+    background: #f5f6ff8d;
+    border-radius: 200%;
+
+    z-index: -1;
+}
+
+.faq-text{
+    max-width: 500px;
+}
+
+.badge {
+    background: #f9eecf;
+    padding: 8px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #d18a00;
+}
+
+.faq-text h1 {
+    font-size: 48px;
+    margin: 20px 0;
+    font-weight: 700;
+}
+
+.faq-text p {
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+
+    .hero-btns .btn-primary{
+        text-decoration: none;
+          background-color: #02013e;
+          color: white;
+        border-radius: 30px;
+          padding: 10px 20px;
+        margin-right: 25px;
+       font-weight: 500;
+    }
+    .hero-btns .btn-primary:hover{
+        border: 2px solid rgb(175, 175, 175);
+        border-radius: 30px;
+        color: black;
+        text-decoration: none;
+       font-weight: 500;
+        padding: 10px 20px;
+    background: #fff;   
+}
+    .hero-btns .btn-outline {
+        border: 2px solid rgb(175, 175, 175);
+        border-radius: 30px;
+        color: black;
+        text-decoration: none;
+       font-weight: 500;
+        padding: 10px 20px;
+    }
+.hero-btns .btn-outline:hover{
+    text-decoration: none;
+      background-color: #02013e;
+     color: white;
+       border-radius: 30px;
+       padding: 10px 20px;
+      margin-right: 25px;          
+     font-weight: 500;
+}
+
+.hero-img img {
+    width: 680px;
+    height: auto;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+@media (max-width: 900px) {
+  .faq-hero {
+    flex-direction: column;
+    padding: 40px 5%;
+  }
+  .faq-text {
+    max-width: 100%;
+    text-align: center;
+  }
+  .hero-img img {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 30px;
+  }
+}
+
+ .faq-buttons .btn-primary{
+        text-decoration: none;
+          background-color: #02013e;
+          color: white;
+        border-radius: 30px;
+          padding: 10px 20px;
+        margin-right: 25px;
+       font-weight: 500;
+    }
+    .faq-buttons .btn-primary:hover{
+        border: 2px solid rgb(175, 175, 175);
+        border-radius: 30px;
+        color: black;
+        text-decoration: none;
+       font-weight: 500;
+        padding: 10px 20px;
+    background: #fff;   
+}
+.faq-buttons .btn-outline {
+        border: 2px solid rgb(175, 175, 175);
+        border-radius: 30px;
+        color: black;
+        text-decoration: none;
+       font-weight: 500;
+        padding: 10px 20px;
+    }
+.faq-buttons .btn-outline:hover{
+    text-decoration: none;
+      background-color: #02013e;
+     color: white;
+       border-radius: 30px;
+       padding: 10px 20px;
+      margin-right: 25px;          
+     font-weight: 500;
+}
+.right{
+    width: 50%;
+    text-align: right;
+}
+
+.right img{
+    width: 100%;
+    max-width: 480px;
+}
+
+/*faq*/
+:root {
+  --dark-blue: #0b105e;
+  --text-gray: #777;
+  --bg-light: #f9f9fb;
+  --max-width: 900px;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg-light);
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Section Header ===== */
+.faq-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.faq-header .faq-label {
+  background: #f5c97d;
+  color: #333;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.faq-header h2 {
+  margin-top: 18px;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--dark-blue);
+}
+
+.faq-header p {
+  max-width: 650px;
+  margin: 12px auto 40px;
+  color: var(--text-gray);
+  line-height: 1.6;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: var(--bg-light);
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== FAQ 2===== */
+.faq-container {
+  text-align: center;
+  padding: 80px 20px;
+}
+.faq-label {
+  background: #f8d48f;
+  color: #333;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.faq-header h2 {
+  margin-top: 18px;
+  color: var(--dark-blue);
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.faq-header p {
+  color: var(--text-gray);
+  max-width: 650px;
+  margin: 14px auto 40px;
+  line-height: 1.6;
+}
+
+/* ===== FAQ Box ===== */
+.faq-box {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.faq-question {
+  padding: 18px 20px;
+  font-weight: 700;
+  font-size: 16px;
+  border-bottom: 1px solid #f1f1f1;
+  cursor: pointer;
+}
+.faq-question.active {
+  background: var(--dark-blue);
+  color: #fff;
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+}
+
+.faq-answer {
+  padding: 18px 28px 22px;
+  color: var(--text-gray);
+  font-size: 15px;
+  line-height: 1.7;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.faq-item:last-child .faq-question {
+  border-bottom: none;
+}
+
+
+ @media (max-width: 600px) {
+  .faq-box {
+    padding: 0;
+    margin: 0 10px;
+  }
+  .faq-question, .faq-answer {
+    padding: 15px 12px;
+  }
+}
+
+
+.testimonials {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.section-header {
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.section-header .tag {
+  background: #fdeed9;
+  color: #f4b183;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: #001b48;
+  margin-bottom: 15px;
+}
+
+.section-header p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.testimonial-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 10px;
+  padding: 30px;
+  width: 350px;
+  height: 350px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+    border: 2px solid #020072;
+}
+
+.card p {
+  font-style: italic;
+  color: #a8a8a8;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: -20px;
+}
+
+.profile h4 {
+  color: #222;
+  font-size: 1rem;
+  margin-bottom: auto;
+}
+
+.profile span {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 700px) {
+  .testimonial-cards {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+
+
+/* Footer CSS */
+:root{
+  --muted:#9a9a9a;
+  --heading:#111;
+  --social-bg:#0b1a5a; 
+  --container-width:1100px;
+}
+
+.site-footer{
+  background: #fff;
+  color: var(--muted);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  padding: 48px 20px 32px;
+  box-sizing: border-box;
+}
+
+.container{
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+/* the 4 columns  oo topka */
+.footer-top{
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1.8fr; 
+  gap: 28px 40px;
+  align-items: start;
+  padding-bottom: 36px;
+}
+
+/* Column headings */
+.footer-top .col h4{
+  color: var(--heading);
+  font-size: 16px;
+  margin: 0 0 14px;
+  font-weight: 700;
+}
+
+/* About paragraph */
+.about p{
+  color: #9b9b9b;
+  line-height: 1.7;
+  margin: 0 0 18px;
+  max-width: 420px;
+}
+
+.socials{
+  display:flex;
+  gap:12px;
+  margin-top:6px;
+}
+
+.social{
+  display:inline-flex;
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:var(--social-bg);
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  box-shadow: 0 4px 14px rgba(11,26,90,0.14);
+}
+
+/* links lists */
+.links ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+  color:var(--muted);
+}
+
+.links ul li{
+  margin-bottom:12px;
+}
+
+.links ul li a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:15px;
+}
+
+/* contact list */
+.contact-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+  color:var(--muted);
+}
+
+.contact-list li{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin-bottom:14px;
+  font-size:15px;
+  color:var(--muted);
+}
+
+/* small icons in contact items */
+.contact-list svg{
+  width:18px;
+  height:18px;
+  flex: 0 0 18px;
+}
+
+.footer-bottom{
+  border-top: 0px solid rgba(0,0,0,0.03);
+  text-align:center;
+  padding-top:16px;
+  color:#b8b8b8;
+  font-size:14px;
+}
+
+.footer-bottom .heart{
+  color:#e65b67;
+  font-weight:700;
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .contact-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .contact-list li span {
+    margin-left: 0;
+  }
+}
